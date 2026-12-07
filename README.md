@@ -22,6 +22,6 @@ Space: pause.
 G: record frames.
 Esc: quit.
 
-Gif of the simulation before:
+Gif of the simulation:
 
 <img width="500" height="292" alt="ising_model" src="https://github.com/user-attachments/assets/fba425f2-2550-4e14-bced-f8db85329e11" />

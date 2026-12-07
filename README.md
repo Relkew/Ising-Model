@@ -1,26 +1,26 @@
 # Ising-Model
 Project 7 for PH 385
 
-How the Ising model works
-Setup: each site of an L×L×L lattice (30×30×30 in your code) holds a spin that is +1 or −1. The edges wrap around (periodic boundaries). The energy is lower when neighboring spins agree.
-Metropolis step: pick a random spin and compute ΔE, the energy change if it flipped (2 · spin · (sum of neighbors)). If ΔE ≤ 0, flip it. Otherwise flip it with probability e^(−ΔE/T). Thermal noise lets spins flip against their neighbors.
-Sweep: L³ of these attempts, so every spin gets about one chance to flip.
-Magnetization: |M| = |sum of all spins| / L³. At low T the spins line up and |M| is near 1. At high T thermal noise wins and |M| is near 0. A phase transition happens in between at a critical temperature, Tc.
+How the Ising model works /n
+Setup: each site of an L×L×L lattice (30×30×30 in your code) holds a spin that is +1 or −1. The edges wrap around (periodic boundaries). The energy is lower when neighboring spins agree. /n
+Metropolis step: pick a random spin and compute ΔE, the energy change if it flipped (2 · spin · (sum of neighbors)). If ΔE ≤ 0, flip it. Otherwise flip it with probability e^(−ΔE/T). Thermal noise lets spins flip against their neighbors. /n
+Sweep: L³ of these attempts, so every spin gets about one chance to flip. /n
+Magnetization: |M| = |sum of all spins| / L³. At low T the spins line up and |M| is near 1. At high T thermal noise wins and |M| is near 0. A phase transition happens in between at a critical temperature, Tc. /n
 Main.cpp scans T from 0.01 to 4.01, runs 200 sweeps at each T, averages |M| after a warm-up, and writes the result to a CSV.
 
 The viewer
-Left: a 2D slice of the lattice at one z-layer, with orange for spin up and blue for spin down.
-Right: a plot of |M| against T, built up live as the simulation runs. A white marker shows the current state.
-Controls:
-Left/Right: lower or raise T.
-A: auto-ramp T from 0.5 to 4.0, starting from all spins up.
-X: random start, where you can watch domains coarsen at low T.
-R: reset to all spins up. 
-" , " and " . ": change the displayed layer.
-Up/Down: change sweeps per frame.
-Space: pause.
-G: record frames.
-Esc: quit.
+Left: a 2D slice of the lattice at one z-layer, with orange for spin up and blue for spin down. /n
+Right: a plot of |M| against T, built up live as the simulation runs. A white marker shows the current state. /n
+Controls: /n
+Left/Right: lower or raise T. /n
+A: auto-ramp T from 0.5 to 4.0, starting from all spins up. /n
+X: random start, where you can watch domains coarsen at low T. /n
+R: reset to all spins up. /n
+" , " and " . ": change the displayed layer. /n
+Up/Down: change sweeps per frame. /n
+Space: pause. /n
+G: record frames. /n
+Esc: quit. /n
 
 Gif of the simulation:
 
